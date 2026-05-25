@@ -1,0 +1,6 @@
+{
+  "name": "Monk Mode",
+  "description": "A 6-month quiet self-rebuilding tracker with custom AI blueprinting and daily discipline logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
